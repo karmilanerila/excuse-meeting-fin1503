@@ -1,7 +1,7 @@
 """Clearer Action Items — one-liner entry for a make.fun bounty.
 
 Bounty: the funniest one-line excuse for falling asleep in a meeting.
-The entry is printed exactly as submitted, nothing more.
+The entry is printed exactly as submitted, word for word.
 """
 
 ENTRY = (
